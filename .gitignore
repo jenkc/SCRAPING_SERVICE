@@ -3,4 +3,4 @@ __pycache__/
 *.pyc
 venv/
 .venv/
-price_comparison.csv
+product_comparison.csv
